@@ -40,3 +40,7 @@ Observed local output:
 - Generic mapped logic cell count is an exploratory proxy only; no physical area, timing, power, bandwidth, manufacturing cost, or post-route PPBA metric is claimed.
 - Independent Icarus Verilog simulation and trusted main-branch native Yosys 0.33 recheck have not yet been executed locally (pending CI).
 - AI-assisted design synthesis, algebraic analysis, and automated search were used to generate and optimize this RTL.
+
+## Optional public declarations
+
+Model: Gemini + DeepSeek
